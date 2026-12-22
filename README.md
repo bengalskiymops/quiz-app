@@ -12,18 +12,30 @@
 - Защита от дублирования ответов и проверка прав доступа при редактировании/удалении
 - Сохранение истории игр и результатов
 
+## Скриншоты
+
+![Главное меню](docs/menu.png)
+![Тестовая игра](docs/test.png)
+![Результаты](docs/results.png)
+
 ## Стек технологий
 
 - **Frontend:** React, Axios, Socket.IO-client
 - **Backend:** Node.js, Express, Socket.IO, Prisma ORM
 - **База данных:** PostgreSQL / SQLite
 
+## Ограничения и заметки
+
+- Проект создан как учебный прототип в рамках практики, поэтому не рассчитан на продакшен без доработки.
+- Перед реальным запуском нужно заменить `JWT_SECRET` на надёжный случайный ключ и не хранить секреты в репозитории.
+- Часть проверок и настроек (например, выбор между SQLite и PostgreSQL и работа с медиафайлами) завязана на локальную среду разработки.
+
 ## Установка и запуск
 
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone [https://github.com/bengalskiymops/quiz-app.git](https://github.com/bengalskiymops/quiz-app.git)
+git clone https://github.com/bengalskiymops/quiz-app.git
 cd quiz-app
 ```
 
